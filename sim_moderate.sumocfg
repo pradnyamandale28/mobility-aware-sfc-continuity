@@ -1,0 +1,13 @@
+<configuration>
+    <input>
+        <net-file value="grid_moderate.net.xml"/>
+        <route-files value="trips_moderate.rou.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="300"/>
+    </time>
+    <report>
+        <verbose value="true"/>
+    </report>
+</configuration>
